@@ -1,0 +1,53 @@
+{
+ "app": "NDTV News",
+ "domain": "ndtv.com",
+ "page": "https://eddieatadapty.github.io/ndtv-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "No time to read? No problem. Hands-free news, read aloud in familiar NDTV anchor voices.",
+   "headline": "No time to read? Listen.",
+   "asks": "Whose voice do you want to hear?",
+   "paywall_opens_on": "Keep listening when you leave the app, Yearly ₹549",
+   "note": "an Audio Beep plays in Shiv Aroor’s or Padmaja Joshi’s voice before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "Qualcomm is cutting jobs. What does the severance package look like for its India employees? Get the full breakdown on the NDTV app.",
+   "headline": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
+   "asks": "Which news should reach you first?",
+   "paywall_opens_on": "Read on without the ads, Yearly ₹549, 22% less than monthly",
+   "note": "alerts asked with the Qualcomm story and their topic already on"
+  },
+  {
+   "channel": "Meta",
+   "ad": "सवाल जो पूछे जाने चाहिए। खबरें जो मायने रखती हैं। NDTV ऐप डाउनलोड करें।",
+   "headline": "हर बड़ी ख़बर, दमदार अंदाज़ में।",
+   "asks": "Which language do you want your news in?",
+   "paywall_opens_on": "4.5 stars from 15,328 ratings in India above the plans, Yearly ₹549",
+   "note": "the language is asked once and kept; NDTV इंडिया plays live first"
+  }
+ ],
+ "today": {
+  "text": "every Meta ad we could load links to Google Play, and every install opens on the same Home",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "monthly": "₹59",
+  "yearly": "₹549",
+  "trial": "none",
+  "source": "Indian App Store In-App Purchases (NDTV News Ad Free Version: ₹59, ₹299, ₹549); periods read from the listing’s “each month or year”, not confirmed"
+ },
+ "ads_link_to": "play.google.com (all 29 NDTV Meta ads the Ad Library loaded, 7 December 2026)",
+ "rebuild": "each Meta ad opens its own first launch: what the ad sold first, one question, a first win before any price, and Premium offered where it fixes something",
+ "ideas": [
+  {"n": 1, "title": "Open on what the ad sold", "screen": "Arrive", "outcome": "CR +5–10%"},
+  {"n": 2, "title": "Ask the language once, and keep it", "screen": "One question", "outcome": "CR +3–8%"},
+  {"n": 3, "title": "Ask for alerts with the story they came for", "screen": "First win", "outcome": "CR +5–10%"},
+  {"n": 4, "title": "Offer Premium where it fixes something", "screen": "Paywall", "outcome": "CR +10–20%"},
+  {"n": 5, "title": "Make the year the obvious choice", "screen": "Paywall", "outcome": "ARPU +10–15%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+10–15%"},
+ "languages": ["EN", "HI"],
+ "url": "https://eddieatadapty.github.io/ndtv-flow-rebuild/"
+}
